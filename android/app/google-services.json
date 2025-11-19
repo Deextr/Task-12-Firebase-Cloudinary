@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "695574391500",
+    "project_id": "notes-eb4aa",
+    "storage_bucket": "notes-eb4aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695574391500:android:6d4b93213bfd54c6a93069",
+        "android_client_info": {
+          "package_name": "com.example.flutter_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBArjni0-SmIbX8ICROQ0nqIcAF8W3OlsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
