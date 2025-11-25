@@ -1,6 +1,8 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_crud/crud_service.dart';
+import 'package:flutter_crud/auth_service.dart';
+import 'package:flutter_crud/Login.dart';
 
 class HomePage extends StatefulWidget {
   HomePage({super.key});
@@ -41,6 +43,11 @@ class _HomePageState extends State<HomePage> {
               });
             },
             tooltip: showFavoritesOnly ? 'Show All' : 'Show Favorites Only',
+          ),
+          IconButton(
+            icon: const Icon(Icons.logout, color: Colors.white),
+            onPressed: () => _logout(context),
+            tooltip: 'Logout',
           ),
         ],
       ),
@@ -228,5 +235,14 @@ class _HomePageState extends State<HomePage> {
         ],
       ),
       );
+  }
+
+  void _logout(BuildContext context) async {
+    final auth = AuthService();
+    await auth.signOut();
+    Navigator.pushReplacement(
+      context,
+      MaterialPageRoute(builder: (_) => LoginPage()),
+    );
   }
 }
